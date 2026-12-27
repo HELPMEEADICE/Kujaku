@@ -6,6 +6,7 @@ Run KiCad DRC with zone refill and schematic parity separately.
 """
 
 import argparse
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -157,6 +158,57 @@ def drill_overlaps(board):
     return sorted(hits)
 
 
+def routing(board):
+    """Planar track length only. No via barrels, pads or zones."""
+    lengths, vias = Counter(), Counter()
+    for item in board.GetTracks():
+        name = item.GetNetname()
+        if isinstance(item, pcb.PCB_VIA):
+            vias[name] += 1
+        else:
+            lengths[name] += item.GetLength() / 1e6
+    return lengths, vias
+
+
+def compare_routing(old, new):
+    before, after = routing(old), routing(new)
+    groups = {
+        "All": r".*",
+        "Fused feeds": r"/Channels \d/CH\d+_POS",
+        "Switched returns": r"/Channels \d/CH\d+_NEG",
+        "CH5 feed": r"/Channels 2/CH5_POS",
+        "ISENSE": r"/Channels \d/ISENSE_\d+",
+        "ISENSE_9": r"/Channels 3/ISENSE_9",
+        "PWM": r"PWM_\d+",
+        "I2C": r"I2C_(SDA|SCL)",
+        "3.3V_SYS": r"3\.3V_SYS",
+        "BUCK_BOOT": r"/Power/BUCK_BOOT",
+        "BUCK_FB": r"/Power/BUCK_FB",
+        "5V_BUCK": r"/Power/5V_BUCK",
+    }
+    print("Track group             V2.1 mm  vias       V3 mm  vias")
+    for label, pattern in groups.items():
+        values = [sum(v for n, v in data.items() if re.fullmatch(pattern, n))
+                  for data in (*before, *after)]
+        print(f"{label:20} {values[0]:10.2f} {values[1]:5}  {values[2]:10.2f} {values[3]:5}")
+
+    errors = []
+    required = {f"/Power/BUCK_{name}": 0 for name in ("BOOT", "FB", "SW")}
+    for channel in range(1, 13):
+        base = f"/Channels {(channel + 2) // 3}/CH{channel}"
+        required[base + "_POS"] = 1.00
+        required[base + "_NEG"] = 0.75
+    for net in required:
+        if not after[0][net] or after[1][net]:
+            errors.append(f"{net} needs a direct route without vias")
+    for t in new.GetTracks():
+        net = t.GetNetname()
+        if net in required and not isinstance(t, pcb.PCB_VIA):
+            if t.GetLayer() != pcb.F_Cu or t.GetWidth() < pcb.FromMM(required[net]):
+                errors.append(f"{net} must stay on F.Cu with width >= {required[net]} mm")
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("board", nargs="?", type=Path, default=TARGET)
@@ -169,6 +221,7 @@ def main():
     new = pcb.LoadBoard(str(args.board.resolve()))
     old = pcb.PCB_IO_KICAD_SEXPR().LoadBoard(str(args.baseline.resolve()), None)
     errors = compare(old, new)
+    errors.extend(compare_routing(old, new))
     drill_overlaps(old)
     hits = drill_overlaps(new)
     for hit in hits:
