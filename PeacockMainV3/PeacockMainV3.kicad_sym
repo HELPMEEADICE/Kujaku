@@ -2252,7 +2252,7 @@
 		)
 		(embedded_fonts no)
 	)
-(symbol "GXI340U"
+(symbol "INA226AIDGSR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2268,7 +2268,7 @@
 				)
 			)
 		)
-		(property "Value" "GXI340U"
+		(property "Value" "INA226AIDGSR"
 			(at 3.81 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2289,7 +2289,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://gxcas.com/uploads/files/202509/GXI340_%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.2_20250919144325.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina226.pdf"
 			(at 8.89 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2300,7 +2300,7 @@
 				)
 			)
 		)
-		(property "Description" "40 V I2C current, voltage and power monitor, MSOP-10"
+		(property "Description" "36 V I2C current, voltage and power monitor, MSOP-10"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2333,7 +2333,7 @@
 				)
 			)
 		)
-		(symbol "GXI340U_0_1"
+		(symbol "INA226AIDGSR_0_1"
 			(rectangle
 				(start 7.62 10.16)
 				(end -7.62 -10.16)
@@ -2346,7 +2346,7 @@
 				)
 			)
 		)
-		(symbol "GXI340U_1_1"
+		(symbol "INA226AIDGSR_1_1"
 			(pin input line
 				(at 10.16 7.62 180)
 				(length 2.54)

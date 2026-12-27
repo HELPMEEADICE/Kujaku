@@ -457,7 +457,7 @@
 			)
 		)
 		(embedded_fonts no)
-	) (symbol "PeacockMainV3:GXI340U"
+	) (symbol "PeacockMainV3:INA226AIDGSR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -473,7 +473,7 @@
 				)
 			)
 		)
-		(property "Value" "GXI340U"
+		(property "Value" "INA226AIDGSR"
 			(at 3.81 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -494,7 +494,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://gxcas.com/uploads/files/202509/GXI340_%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.2_20250919144325.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina226.pdf"
 			(at 8.89 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -505,7 +505,7 @@
 				)
 			)
 		)
-		(property "Description" "40 V I2C current, voltage and power monitor, MSOP-10"
+		(property "Description" "36 V I2C current, voltage and power monitor, MSOP-10"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -538,7 +538,7 @@
 				)
 			)
 		)
-		(symbol "GXI340U_0_1"
+		(symbol "INA226AIDGSR_0_1"
 			(rectangle
 				(start 7.62 10.16)
 				(end -7.62 -10.16)
@@ -551,7 +551,7 @@
 				)
 			)
 		)
-		(symbol "GXI340U_1_1"
+		(symbol "INA226AIDGSR_1_1"
 			(pin input line
 				(at 10.16 7.62 180)
 				(length 2.54)
@@ -2331,13 +2331,9 @@
         (wire (pts (xy 33.02 53.34) (xy 29.21 53.34)) (stroke (width 0) (type default)) (uuid "79d42d8b-98a3-509f-b5db-05cc612db02e"))
 (label "VBAT_IN" (at 29.21 53.34 180) (effects (font (size 0.88 0.88)) (justify left bottom)) (uuid "2c3d9388-c8a4-546d-af0f-7f6a4575421c"))
 (wire (pts (xy 33.02 55.88) (xy 29.21 55.88)) (stroke (width 0) (type default)) (uuid "32cc445d-90fd-525a-beb7-69ce75fc31c4"))
-(global_label "GND" (shape passive) (at 29.21 55.88 0) (effects (font (size 0.9 0.9)) (justify right)) (uuid "8ed32ba2-9c7c-552e-979b-84bd87ae7252") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 29.21 55.88 0) (effects (font (size 0.9 0.9)) (hide yes)))) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 87.63 53.34 0) (unit 1)
-        (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "21dad3b3-c4fd-5c70-a7de-31e07151e6eb")
-        (property "Reference" "J14" (at 91.93 52.04 0) (effects (font (size 1 1)) (justify left))) (property "Value" "MASTER" (at 91.93 53.69 0) (effects (font (size 0.9 0.9)) (justify left))) (property "Footprint" "PeacockMainV3:Remote_Switch" (at 87.63 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "" (at 87.63 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "MPN" "" (at 87.63 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "Manufacturer" "" (at 87.63 53.34 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "f262a435-16cf-520a-a642-ce0a1e4f5dd7")) (pin "2" (uuid "29914718-4096-55ee-9a1b-fb980bcef1f0")) (property "LCSC" "" (at 87.63 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "SMT_Populate" "No" (at 87.63 53.34 0) (effects (font (size 1 1)) (hide yes))) (instances (project "PeacockMainV3" (path "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/6a3a9a84-75ac-519f-97fc-4b3f264d7733" (reference "J14") (unit 1)))))
-        (wire (pts (xy 82.55 53.34) (xy 78.74 53.34)) (stroke (width 0) (type default)) (uuid "f0206b61-0b67-5477-888e-f93f67aad8bb"))
-(label "MASTER_SW" (at 78.74 53.34 180) (effects (font (size 0.88 0.88)) (justify left bottom)) (uuid "73a22f72-9f5a-5499-ab52-e12e1aff81ef"))
-(wire (pts (xy 82.55 55.88) (xy 78.74 55.88)) (stroke (width 0) (type default)) (uuid "95b7d7e3-2f2c-5a78-ba4f-8d2b63ff2227"))
-(global_label "GND" (shape passive) (at 78.74 55.88 0) (effects (font (size 0.9 0.9)) (justify right)) (uuid "a082a234-afd4-51f9-b14e-9de99f0b42ec") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 78.74 55.88 0) (effects (font (size 0.9 0.9)) (hide yes)))) (symbol (lib_id "Transistor_FET:Q_PMOS_GDS") (at 142.24 53.34 0) (unit 1)
+(global_label "GND" (shape passive) (at 29.21 55.88 0) (effects (font (size 0.9 0.9)) (justify right)) (uuid "8ed32ba2-9c7c-552e-979b-84bd87ae7252") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 29.21 55.88 0) (effects (font (size 0.9 0.9)) (hide yes)))) (text "A2 controls pack power" (at 67.31 51.43 0) (effects (font (size 1.35 1.35) (bold yes)) (justify left)) (uuid "21dad3b3-c4fd-5c70-a7de-31e07151e6eb"))
+(text "R51 returns to GND locally.\nNo J14 jumper required." (at 67.31 57.15 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "f0206b61-0b67-5477-888e-f93f67aad8bb"))
+(symbol (lib_id "Transistor_FET:Q_PMOS_GDS") (at 142.24 53.34 0) (unit 1)
         (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c2c37254-84dd-5a9d-b986-7ffb3573a59a")
         (property "Reference" "Q13" (at 136.24 43.18 0) (effects (font (size 1 1)) (justify left))) (property "Value" "HY19P03D" (at 136.24 45.16 0) (effects (font (size 0.9 0.9)) (justify left))) (property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 142.24 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586180101197611008" (at 142.24 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "MPN" "HY19P03D" (at 142.24 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "Manufacturer" "HUAYI" (at 142.24 53.34 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "86abd85c-11e2-559b-88a3-1140d20799cf")) (pin "2" (uuid "8d8fe485-0fde-5b3b-96d3-643709c8c0e8")) (pin "3" (uuid "b2f67644-823b-599e-892b-d8d7a66d73d8")) (property "LCSC" "C122492" (at 142.24 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "SMT_Populate" "Yes" (at 142.24 53.34 0) (effects (font (size 1 1)) (hide yes))) (instances (project "PeacockMainV3" (path "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/6a3a9a84-75ac-519f-97fc-4b3f264d7733" (reference "Q13") (unit 1)))))
         (wire (pts (xy 137.16 53.34) (xy 133.35 53.34)) (stroke (width 0) (type default)) (uuid "cee8c4eb-ca45-5af5-9c9a-24a92d2a0f8e"))
@@ -2353,9 +2349,9 @@
 (wire (pts (xy 196.85 48.26) (xy 196.85 44.45)) (stroke (width 0) (type default)) (uuid "937d62e2-8f0e-5913-b937-9db63bf06838"))
 (label "VBAT_SW_RAW" (at 196.85 44.45 90) (effects (font (size 0.88 0.88)) (justify left bottom)) (uuid "87dccc41-da95-58cc-8437-aa83c1f80fd0"))
 (wire (pts (xy 196.85 58.42) (xy 196.85 62.23)) (stroke (width 0) (type default)) (uuid "4bff72fb-5212-59dc-af10-25934b0645b0"))
-(label "VBAT_IN" (at 196.85 62.23 270) (effects (font (size 0.88 0.88)) (justify left bottom)) (uuid "c4958e98-0949-5e7f-a0d8-a0851a750880")) (symbol (lib_id "PeacockMainV3:GXI340U") (at 320.04 66.04 0) (unit 1)
+(label "VBAT_IN" (at 196.85 62.23 270) (effects (font (size 0.88 0.88)) (justify left bottom)) (uuid "c4958e98-0949-5e7f-a0d8-a0851a750880")) (symbol (lib_id "PeacockMainV3:INA226AIDGSR") (at 320.04 66.04 0) (unit 1)
         (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "318728b9-58aa-588c-b419-3ff8d6222f0f")
-        (property "Reference" "U7" (at 314.04 53.34 0) (effects (font (size 1 1)) (justify left))) (property "Value" "GXI340U" (at 314.04 55.32 0) (effects (font (size 0.9 0.9)) (justify left))) (property "Footprint" "PeacockMainV3:MSOP-10_3x3mm_P0.50mm_HandAssembly" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://gxcas.com/uploads/files/202509/GXI340_%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.2_20250919144325.pdf" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (property "MPN" "GXI340U" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (property "Manufacturer" "Beijing Galaxy-CAS Technology" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "7f16bbe7-2ffe-541e-afc8-23996801632d")) (pin "2" (uuid "caf7b9fa-9121-5edf-8b75-70362c8ce4bb")) (pin "3" (uuid "b4f83c8c-211f-562a-bffb-b817274375ff")) (pin "4" (uuid "59f23f61-b100-519d-af94-56c2ae108420")) (pin "5" (uuid "e802c4ea-7d86-5f80-9fd0-4d65a69e158d")) (pin "6" (uuid "8f802c00-4ed4-5064-b912-074173686249")) (pin "7" (uuid "56fa3cf8-23bf-506a-8803-951e7476d09a")) (pin "8" (uuid "7701bb5c-4c83-5cfd-a3a2-4c2f07003dda")) (pin "9" (uuid "be46f92d-06ef-5994-b327-9914c9046e97")) (pin "10" (uuid "550a4871-6a80-5ad0-8b04-49804474c19c")) (property "LCSC" "" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (property "SMT_Populate" "No" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (instances (project "PeacockMainV3" (path "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/6a3a9a84-75ac-519f-97fc-4b3f264d7733" (reference "U7") (unit 1)))))
+        (property "Reference" "U7" (at 314.04 53.34 0) (effects (font (size 1 1)) (justify left))) (property "Value" "INA226AIDGSR" (at 314.04 55.32 0) (effects (font (size 0.9 0.9)) (justify left))) (property "Footprint" "PeacockMainV3:MSOP-10_3x3mm_P0.50mm_HandAssembly" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina226.pdf" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (property "MPN" "INA226AIDGSR" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (property "Manufacturer" "Texas Instruments" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "7f16bbe7-2ffe-541e-afc8-23996801632d")) (pin "2" (uuid "caf7b9fa-9121-5edf-8b75-70362c8ce4bb")) (pin "3" (uuid "b4f83c8c-211f-562a-bffb-b817274375ff")) (pin "4" (uuid "59f23f61-b100-519d-af94-56c2ae108420")) (pin "5" (uuid "e802c4ea-7d86-5f80-9fd0-4d65a69e158d")) (pin "6" (uuid "8f802c00-4ed4-5064-b912-074173686249")) (pin "7" (uuid "56fa3cf8-23bf-506a-8803-951e7476d09a")) (pin "8" (uuid "7701bb5c-4c83-5cfd-a3a2-4c2f07003dda")) (pin "9" (uuid "be46f92d-06ef-5994-b327-9914c9046e97")) (pin "10" (uuid "550a4871-6a80-5ad0-8b04-49804474c19c")) (property "LCSC" "" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (property "SMT_Populate" "No" (at 320.04 66.04 0) (effects (font (size 1 1)) (hide yes))) (instances (project "PeacockMainV3" (path "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/6a3a9a84-75ac-519f-97fc-4b3f264d7733" (reference "U7") (unit 1)))))
         (wire (pts (xy 330.2 58.42) (xy 334.01 58.42)) (stroke (width 0) (type default)) (uuid "012129b7-0227-5ac0-8c9a-ce5584d7904c"))
 (global_label "3.3V_SYS" (shape passive) (at 334.01 58.42 180) (effects (font (size 0.9 0.9)) (justify left)) (uuid "e24e7132-e3fc-5ba0-8fd8-81841ccaaa10") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 334.01 58.42 0) (effects (font (size 0.9 0.9)) (hide yes))))
 (wire (pts (xy 330.2 60.96) (xy 334.01 60.96)) (stroke (width 0) (type default)) (uuid "09033016-936f-5459-8c3a-340fe4953a6d"))
@@ -2453,7 +2449,7 @@
         (wire (pts (xy 337.82 78.74) (xy 337.82 74.93)) (stroke (width 0) (type default)) (uuid "c44befb8-66ab-5459-9255-e85b17e0a00f"))
 (label "MASTER_GATE" (at 337.82 74.93 90) (effects (font (size 0.88 0.88)) (justify left bottom)) (uuid "dfb8ee92-379a-5aa2-a021-7cb0e458d47e"))
 (wire (pts (xy 337.82 86.36) (xy 337.82 90.17)) (stroke (width 0) (type default)) (uuid "e72f2ae4-3b06-589d-91a1-d2255b5ab169"))
-(label "MASTER_SW" (at 337.82 90.17 270) (effects (font (size 0.88 0.88)) (justify left bottom)) (uuid "ad2cf3b4-8002-5b33-bbda-925d314067f0")) (symbol (lib_id "Device:R") (at 375.92 82.55 0) (unit 1)
+(global_label "GND" (shape passive) (at 337.82 90.17 270) (effects (font (size 0.9 0.9)) (justify left)) (uuid "ad2cf3b4-8002-5b33-bbda-925d314067f0")) (symbol (lib_id "Device:R") (at 375.92 82.55 0) (unit 1)
         (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f36bf96d-bb3a-53fd-8aaa-f2a0e0d3a370")
         (property "Reference" "R52" (at 380.22 81.25 0) (effects (font (size 1 1)) (justify left))) (property "Value" "100k" (at 380.22 82.9 0) (effects (font (size 0.9 0.9)) (justify left))) (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 375.92 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706350726930432" (at 375.92 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "MPN" "0603WAF1003T5E" (at 375.92 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "Manufacturer" "UNI ROYAL Uniroyal Elec" (at 375.92 82.55 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "55a8b0d9-8886-5948-9c85-99e00b5c0e9a")) (pin "2" (uuid "1b22da88-5218-5877-bb76-1fcf85be4405")) (property "LCSC" "C25803" (at 375.92 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "SMT_Populate" "Yes" (at 375.92 82.55 0) (effects (font (size 1 1)) (hide yes))) (instances (project "PeacockMainV3" (path "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/6a3a9a84-75ac-519f-97fc-4b3f264d7733" (reference "R52") (unit 1)))))
         (wire (pts (xy 375.92 78.74) (xy 375.92 74.93)) (stroke (width 0) (type default)) (uuid "75a2adf1-3eab-532a-ae5f-452de98108c2"))
