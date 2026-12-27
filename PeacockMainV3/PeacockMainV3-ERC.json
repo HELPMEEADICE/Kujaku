@@ -1,0 +1,55 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-27T22:57:59",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2",
+            "violations": []
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/6a3a9a84-75ac-519f-97fc-4b3f264d7733",
+            "violations": []
+        },
+        {
+            "path": "/Control/",
+            "uuid_path": "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/85958681-2c01-5db0-964d-097aba42138c",
+            "violations": []
+        },
+        {
+            "path": "/Channels 1/",
+            "uuid_path": "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/1325a79e-edec-5427-a891-0b40b0eaf1c8",
+            "violations": []
+        },
+        {
+            "path": "/Channels 2/",
+            "uuid_path": "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/e2d70a0d-d642-5b10-a808-4d379b072ad5",
+            "violations": []
+        },
+        {
+            "path": "/Channels 3/",
+            "uuid_path": "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/53043fd5-6a3a-5c01-946f-3fa52ad98af4",
+            "violations": []
+        },
+        {
+            "path": "/Channels 4/",
+            "uuid_path": "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/f5b0869d-3d0e-5361-b297-570d2e938c9b",
+            "violations": []
+        },
+        {
+            "path": "/Sampling/",
+            "uuid_path": "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/ae0e0f13-654c-58d1-976c-13ed11e23e28",
+            "violations": []
+        }
+    ],
+    "source": "PeacockMainV3.kicad_sch"
+}
