@@ -1,6 +1,6 @@
 (kicad_sch (version 20250114) (generator "eeschema") (uuid "5572930e-0df0-5620-afb8-266aa25f2ca9") (paper "A3")
     (title_block (title "Power") (date "2026-12-27") (rev "V3") (company "Peacock") (comment 1 ""))
-    (lib_symbols (symbol "Connector_Generic:Conn_01x02"
+    (lib_symbols (symbol "PeacockMainV3:Battery_16AWG"
 		(pin_names
 			(offset 1.016)
 			(hide yes)
@@ -20,7 +20,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "Battery_16AWG"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30,7 +30,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PeacockMainV3:Battery_16AWG"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52,7 +52,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Main power input, 16 AWG wire pads"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74,7 +74,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
+		(property "ki_fp_filters" "PeacockMainV3:Battery_16AWG"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85,7 +85,7 @@
 				)
 			)
 		)
-		(symbol "Conn_01x02_1_1"
+		(symbol "Battery_16AWG_1_1"
 			(rectangle
 				(start -1.27 1.27)
 				(end 1.27 -3.81)
@@ -527,7 +527,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "*TSSOP*3x3mm?P0.5mm*"
+		(property "ki_fp_filters" "PeacockMainV3:MSOP-10_3x3mm_P0.50mm_HandAssembly"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1300,7 +1300,7 @@
 			)
 		)
 		(embedded_fonts no)
-	) (symbol "Device:C_Polarized"
+	) (symbol "PeacockMainV3:Cap_8x10p5"
 		(pin_numbers
 			(hide yes)
 		)
@@ -1323,7 +1323,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "Cap_8x10p5"
 			(at 0.635 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1334,7 +1334,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PeacockMainV3:Cap_8x10p5"
 			(at 0.9652 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1356,7 +1356,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "Polarized capacitor, 8 x 10.5 mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1378,7 +1378,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "CP_*"
+		(property "ki_fp_filters" "PeacockMainV3:Cap_8x10p5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1389,7 +1389,7 @@
 				)
 			)
 		)
-		(symbol "C_Polarized_0_1"
+		(symbol "Cap_8x10p5_0_1"
 			(rectangle
 				(start -2.286 0.508)
 				(end 2.286 1.016)
@@ -1437,7 +1437,7 @@
 				)
 			)
 		)
-		(symbol "C_Polarized_1_1"
+		(symbol "Cap_8x10p5_1_1"
 			(pin passive line
 				(at 0 3.81 270)
 				(length 2.794)
@@ -2327,7 +2327,7 @@
     (text "Power" (at 17.78 17.78 0) (effects (font (size 3 3)) (justify left)) (uuid "02a6ad16-ebe2-5684-8670-8e9508dee842")) (text "U7    /    0x44" (at 321.31 43.18 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left)) (uuid "4c39943b-88c6-44fc-b95e-0c6aa57f1490"))
 (text "R49    2 mOhm, high-side shunt\nR59 / R60    10 Ohm input pair\nC14    100 nF differential filter" (at 321.31 53.34 0) (effects (font (size 1.35 1.35)) (justify left)) (uuid "c2e2250f-08a1-4147-92e5-307e356cee3d"))
 (text "3S battery / high-side master / total Kelvin sense" (at 17.78 24 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "cebe0dbe-6529-5c92-9bae-d3d0ba463563")) (text "SCT2331 5 V / three-input Schottky OR / ME6211 3.3 V" (at 17.78 133 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "aad84630-0154-5b3c-8279-6cb54c3dc262"))
-    (symbol (lib_id "Connector_Generic:Conn_01x02") (at 38.1 53.34 0) (unit 1)
+    (symbol (lib_id "PeacockMainV3:Battery_16AWG") (at 38.1 53.34 0) (unit 1)
         (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "87f62893-6c21-5cc8-8e33-e8b4ef0f45f6")
         (property "Reference" "J13" (at 42.4 52.04 0) (effects (font (size 1 1)) (justify left))) (property "Value" "BATTERY 16AWG" (at 42.4 53.69 0) (effects (font (size 0.9 0.9)) (justify left))) (property "Footprint" "PeacockMainV3:Battery_16AWG" (at 38.1 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "" (at 38.1 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "MPN" "" (at 38.1 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "Manufacturer" "" (at 38.1 53.34 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "d0e4d201-1d55-57ab-879a-6f7f18dd5094")) (pin "2" (uuid "65084584-0fc9-50d8-8389-9d276a061c2f")) (property "LCSC" "" (at 38.1 53.34 0) (effects (font (size 1 1)) (hide yes))) (property "SMT_Populate" "No" (at 38.1 53.34 0) (effects (font (size 1 1)) (hide yes))) (instances (project "PeacockMainV3" (path "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/6a3a9a84-75ac-519f-97fc-4b3f264d7733" (reference "J13") (unit 1)))))
         (wire (pts (xy 33.02 53.34) (xy 29.21 53.34)) (stroke (width 0) (type default)) (uuid "79d42d8b-98a3-509f-b5db-05cc612db02e"))
@@ -2403,13 +2403,13 @@
         (wire (pts (xy 29.21 82.55) (xy 25.4 82.55)) (stroke (width 0) (type default)) (uuid "82ed2040-4144-5050-ad2e-a24e6605b49f"))
 (label "VBAT_IN" (at 25.4 82.55 180) (effects (font (size 0.88 0.88)) (justify right bottom)) (uuid "a38c0bd8-0155-5674-8fc5-9d853ae806b9"))
 (wire (pts (xy 36.83 82.55) (xy 40.64 82.55)) (stroke (width 0) (type default)) (uuid "f7efd457-ef9d-533b-a25f-324401249491"))
-(global_label "GND" (shape passive) (at 40.64 82.55 180) (effects (font (size 0.9 0.9)) (justify left)) (uuid "32f5d1d0-1bde-5dbd-913a-d16410c9d97a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 40.64 82.55 0) (effects (font (size 0.9 0.9)) (hide yes)))) (symbol (lib_id "Device:C_Polarized") (at 71.12 82.55 0) (unit 1)
+(global_label "GND" (shape passive) (at 40.64 82.55 180) (effects (font (size 0.9 0.9)) (justify left)) (uuid "32f5d1d0-1bde-5dbd-913a-d16410c9d97a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 40.64 82.55 0) (effects (font (size 0.9 0.9)) (hide yes)))) (symbol (lib_id "PeacockMainV3:Cap_8x10p5") (at 71.12 82.55 0) (unit 1)
         (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "97961eb6-1ed4-51d2-8270-3297d31fc50b")
         (property "Reference" "C1" (at 75.42 81.25 0) (effects (font (size 1 1)) (justify left))) (property "Value" "220uF 25V" (at 75.42 82.9 0) (effects (font (size 0.9 0.9)) (justify left))) (property "Footprint" "PeacockMainV3:Cap_8x10p5" (at 71.12 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/lineup/conductive-polymer-hybrid-aluminum-electrolytic/series/79/model/82" (at 71.12 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "MPN" "EEH-ZA1E221P" (at 71.12 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "Manufacturer" "Panasonic" (at 71.12 82.55 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "00bf0632-69fe-575e-b71c-b3bd36efec61")) (pin "2" (uuid "815e7ea6-6369-5c08-9fe8-fa78d4a1e719")) (property "LCSC" "" (at 71.12 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "SMT_Populate" "No" (at 71.12 82.55 0) (effects (font (size 1 1)) (hide yes))) (instances (project "PeacockMainV3" (path "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/6a3a9a84-75ac-519f-97fc-4b3f264d7733" (reference "C1") (unit 1)))))
         (wire (pts (xy 71.12 78.74) (xy 71.12 74.93)) (stroke (width 0) (type default)) (uuid "e8b34f69-2ed1-5d13-b779-db5cfe07f463"))
 (label "VBAT_IN" (at 71.12 74.93 0) (effects (font (size 0.88 0.88)) (justify left bottom)) (uuid "36270677-6880-5915-a8b7-18511f800b28"))
 (wire (pts (xy 71.12 86.36) (xy 71.12 90.17)) (stroke (width 0) (type default)) (uuid "e9bc8767-01c2-5f94-bc6a-31355f72a8a1"))
-(global_label "GND" (shape passive) (at 71.12 90.17 180) (effects (font (size 0.9 0.9)) (justify left)) (uuid "324d83cd-ae2a-54f3-a92d-ef66b125ff74") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 71.12 90.17 0) (effects (font (size 0.9 0.9)) (hide yes)))) (symbol (lib_id "Device:C_Polarized") (at 109.22 82.55 0) (unit 1)
+(global_label "GND" (shape passive) (at 71.12 90.17 180) (effects (font (size 0.9 0.9)) (justify left)) (uuid "324d83cd-ae2a-54f3-a92d-ef66b125ff74") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 71.12 90.17 0) (effects (font (size 0.9 0.9)) (hide yes)))) (symbol (lib_id "PeacockMainV3:Cap_8x10p5") (at 109.22 82.55 0) (unit 1)
         (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d036e066-8a5f-54dc-a2c3-43a0a7fa127e")
         (property "Reference" "C2" (at 113.52 81.25 0) (effects (font (size 1 1)) (justify left))) (property "Value" "220uF 25V" (at 113.52 82.9 0) (effects (font (size 0.9 0.9)) (justify left))) (property "Footprint" "PeacockMainV3:Cap_8x10p5" (at 109.22 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/lineup/conductive-polymer-hybrid-aluminum-electrolytic/series/79/model/82" (at 109.22 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "MPN" "EEH-ZA1E221P" (at 109.22 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "Manufacturer" "Panasonic" (at 109.22 82.55 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "a36c9a10-8eca-56be-886f-830030bf55b5")) (pin "2" (uuid "e2dbf319-a6b6-5683-acde-2cdd4f13533d")) (property "LCSC" "" (at 109.22 82.55 0) (effects (font (size 1 1)) (hide yes))) (property "SMT_Populate" "No" (at 109.22 82.55 0) (effects (font (size 1 1)) (hide yes))) (instances (project "PeacockMainV3" (path "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/6a3a9a84-75ac-519f-97fc-4b3f264d7733" (reference "C2") (unit 1)))))
         (wire (pts (xy 109.22 78.74) (xy 109.22 74.93)) (stroke (width 0) (type default)) (uuid "d486b8de-db87-575d-b2b5-843e9833f39d"))

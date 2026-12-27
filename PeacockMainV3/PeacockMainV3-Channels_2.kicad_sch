@@ -1,6 +1,6 @@
 (kicad_sch (version 20250114) (generator "eeschema") (uuid "111e2f18-51e9-50f2-ac59-a4187d5baadc") (paper "A3") (title_block (title "Peacock V3 - Channels 4 to 6") (date "2026-12-27") (rev "V3") (company "Peacock"))
 (lib_symbols
-(symbol "Device:Fuse"
+(symbol "PeacockMainV3:PPTC_1812"
 		(pin_numbers
 			(hide yes)
 		)
@@ -22,7 +22,7 @@
 				)
 			)
 		)
-		(property "Value" "Fuse"
+		(property "Value" "PPTC_1812"
 			(at -1.905 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1812_4532Metric"
 			(at -1.778 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54,7 +54,7 @@
 				)
 			)
 		)
-		(property "Description" "Fuse"
+		(property "Description" "Resettable PPTC fuse, 1812"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76,7 +76,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "*Fuse*"
+		(property "ki_fp_filters" "Resistor_SMD:R_1812_4532Metric"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87,7 +87,7 @@
 				)
 			)
 		)
-		(symbol "Fuse_0_1"
+		(symbol "PPTC_1812_0_1"
 			(rectangle
 				(start -0.762 -2.54)
 				(end 0.762 2.54)
@@ -112,7 +112,7 @@
 				)
 			)
 		)
-		(symbol "Fuse_1_1"
+		(symbol "PPTC_1812_1_1"
 			(pin passive line
 				(at 0 3.81 270)
 				(length 1.27)
@@ -152,7 +152,7 @@
 		)
 		(embedded_fonts no)
 	)
-(symbol "Connector_Generic:Conn_01x02"
+(symbol "PeacockMainV3:GX12_Leadout"
 		(pin_names
 			(offset 1.016)
 			(hide yes)
@@ -172,7 +172,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "GX12_Leadout"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -182,7 +182,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PeacockMainV3:GX12_Leadout_1x02_P5.00mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -204,7 +204,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Two soldered wires to GX12 output"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -226,7 +226,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
+		(property "ki_fp_filters" "PeacockMainV3:GX12_Leadout_1x02_P5.00mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -237,7 +237,7 @@
 				)
 			)
 		)
-		(symbol "Conn_01x02_1_1"
+		(symbol "GX12_Leadout_1_1"
 			(rectangle
 				(start -1.27 1.27)
 				(end 1.27 -3.81)
@@ -909,7 +909,7 @@
 )
 (text "Channels 4–6    PWM outputs and low-side current sensing" (at 22.86 20.32 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid "5cc93842-4054-5e7a-8182-0ee8daf973d3"))
 (text "CH4" (at 25.4 35.56 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "5fd1a3c6-96b9-5887-b1c1-0687c4604283"))
-(symbol (lib_id "Device:Fuse") (at 40.64 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ec3e69f0-1073-5beb-bf0b-5fefa31ed8f0")
+(symbol (lib_id "PeacockMainV3:PPTC_1812") (at 40.64 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ec3e69f0-1073-5beb-bf0b-5fefa31ed8f0")
  (property "Reference" "F4" (at 44.79 57.12 0) (effects (font (size 0.99 0.99)) (justify left)))
  (property "Value" "BSMD1812-150-24V" (at 44.79 58.82 0) (effects (font (size 0.87 0.87)) (justify left)))
  (property "Footprint" "Resistor_SMD:R_1812_4532Metric" (at 40.64 58.42 0) (effects (font (size 0.87 0.87)) (hide yes)))
@@ -925,7 +925,7 @@
 (global_label "VBAT_SW" (shape passive) (at 40.64 49.53 180) (effects (font (size 0.87 0.87)) (justify left)) (uuid "12b9e50d-46de-5bec-ad86-cfce5ba4f9b1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 40.64 49.53 0) (effects (font (size 1 1)) (hide yes))))
 (wire (pts (xy 40.64 62.23) (xy 40.64 67.31)) (stroke (width 0) (type default)) (uuid "348ddf32-1251-5ad5-ab9f-0eacf969475b"))
 (label "CH4_POS" (at 40.64 67.31 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "d3b02f40-4f9e-5202-a7ed-f2c0606343e1"))
-(symbol (lib_id "Connector_Generic:Conn_01x02") (at 87.63 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "544d2106-2b30-59cf-9c25-f89858912377")
+(symbol (lib_id "PeacockMainV3:GX12_Leadout") (at 87.63 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "544d2106-2b30-59cf-9c25-f89858912377")
  (property "Reference" "J4" (at 91.93 57.12 0) (effects (font (size 0.99 0.99)) (justify left)))
  (property "Value" "GX12-2 / 18AWG" (at 91.93 58.82 0) (effects (font (size 0.87 0.87)) (justify left)))
  (property "Footprint" "PeacockMainV3:GX12_Leadout_1x02_P5.00mm" (at 87.63 58.42 0) (effects (font (size 0.87 0.87)) (hide yes)))
@@ -1043,7 +1043,7 @@
 (wire (pts (xy 77.47 176.53) (xy 77.47 181.61)) (stroke (width 0) (type default)) (uuid "5044f5f1-db05-5c25-9da1-f3777218d1a6"))
 (global_label "GND" (shape passive) (at 77.47 181.61 180) (effects (font (size 0.87 0.87)) (justify left)) (uuid "335b2f09-9261-5086-9a1e-78816b02425c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 77.47 181.61 0) (effects (font (size 1 1)) (hide yes))))
 (text "CH5" (at 144.78 35.56 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "2ef3b804-6b89-5109-a2e2-36db4b8f78a4"))
-(symbol (lib_id "Device:Fuse") (at 160.02 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ba30aefe-8667-5e22-b11e-92b5d9b9ec08")
+(symbol (lib_id "PeacockMainV3:PPTC_1812") (at 160.02 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ba30aefe-8667-5e22-b11e-92b5d9b9ec08")
  (property "Reference" "F5" (at 164.17 57.12 0) (effects (font (size 0.99 0.99)) (justify left)))
  (property "Value" "BSMD1812-150-24V" (at 164.17 58.82 0) (effects (font (size 0.87 0.87)) (justify left)))
  (property "Footprint" "Resistor_SMD:R_1812_4532Metric" (at 160.02 58.42 0) (effects (font (size 0.87 0.87)) (hide yes)))
@@ -1059,7 +1059,7 @@
 (global_label "VBAT_SW" (shape passive) (at 160.02 49.53 180) (effects (font (size 0.87 0.87)) (justify left)) (uuid "f9d63ca1-ab56-5d5d-b159-ae8e83ae447d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.02 49.53 0) (effects (font (size 1 1)) (hide yes))))
 (wire (pts (xy 160.02 62.23) (xy 160.02 67.31)) (stroke (width 0) (type default)) (uuid "b6f2425b-cb43-5461-8eb5-beaf5c215286"))
 (label "CH5_POS" (at 160.02 67.31 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "066e3783-8a87-54af-8201-2c5a4be57921"))
-(symbol (lib_id "Connector_Generic:Conn_01x02") (at 207.01 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "52d7f8a4-dfc1-5658-9b1b-34e63e3f79e0")
+(symbol (lib_id "PeacockMainV3:GX12_Leadout") (at 207.01 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "52d7f8a4-dfc1-5658-9b1b-34e63e3f79e0")
  (property "Reference" "J5" (at 211.31 57.12 0) (effects (font (size 0.99 0.99)) (justify left)))
  (property "Value" "GX12-2 / 18AWG" (at 211.31 58.82 0) (effects (font (size 0.87 0.87)) (justify left)))
  (property "Footprint" "PeacockMainV3:GX12_Leadout_1x02_P5.00mm" (at 207.01 58.42 0) (effects (font (size 0.87 0.87)) (hide yes)))
@@ -1177,7 +1177,7 @@
 (wire (pts (xy 196.85 176.53) (xy 196.85 181.61)) (stroke (width 0) (type default)) (uuid "be1e44eb-1c80-5dad-9f7e-f486241651e6"))
 (global_label "GND" (shape passive) (at 196.85 181.61 180) (effects (font (size 0.87 0.87)) (justify left)) (uuid "ac5a4b31-5198-5b91-99b5-8407a3ddc52e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 196.85 181.61 0) (effects (font (size 1 1)) (hide yes))))
 (text "CH6" (at 264.16 35.56 0) (effects (font (size 1.65 1.65)) (justify left)) (uuid "1048ff48-bda7-5dae-bdcf-3069bdd9d380"))
-(symbol (lib_id "Device:Fuse") (at 279.4 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9f3fc972-7d5c-5dd6-9130-c210fbb71423")
+(symbol (lib_id "PeacockMainV3:PPTC_1812") (at 279.4 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9f3fc972-7d5c-5dd6-9130-c210fbb71423")
  (property "Reference" "F6" (at 283.55 57.12 0) (effects (font (size 0.99 0.99)) (justify left)))
  (property "Value" "BSMD1812-150-24V" (at 283.55 58.82 0) (effects (font (size 0.87 0.87)) (justify left)))
  (property "Footprint" "Resistor_SMD:R_1812_4532Metric" (at 279.4 58.42 0) (effects (font (size 0.87 0.87)) (hide yes)))
@@ -1193,7 +1193,7 @@
 (global_label "VBAT_SW" (shape passive) (at 279.4 49.53 180) (effects (font (size 0.87 0.87)) (justify left)) (uuid "093d5748-c983-5c8e-b348-b659ce3e8330") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 279.4 49.53 0) (effects (font (size 1 1)) (hide yes))))
 (wire (pts (xy 279.4 62.23) (xy 279.4 67.31)) (stroke (width 0) (type default)) (uuid "c4286062-0cdc-5d6a-b39f-18cede88f71b"))
 (label "CH6_POS" (at 279.4 67.31 0) (effects (font (size 0.95 0.95)) (justify left bottom)) (uuid "80f224f5-c81b-5e11-a83e-ff2b39d7b1cf"))
-(symbol (lib_id "Connector_Generic:Conn_01x02") (at 326.39 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "3836e222-a8d9-545e-b553-5d2c4029d7e4")
+(symbol (lib_id "PeacockMainV3:GX12_Leadout") (at 326.39 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "3836e222-a8d9-545e-b553-5d2c4029d7e4")
  (property "Reference" "J6" (at 330.69 57.12 0) (effects (font (size 0.99 0.99)) (justify left)))
  (property "Value" "GX12-2 / 18AWG" (at 330.69 58.82 0) (effects (font (size 0.87 0.87)) (justify left)))
  (property "Footprint" "PeacockMainV3:GX12_Leadout_1x02_P5.00mm" (at 326.39 58.42 0) (effects (font (size 0.87 0.87)) (hide yes)))

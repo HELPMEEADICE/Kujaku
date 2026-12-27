@@ -100,13 +100,21 @@ def main():
         out.mkdir()
         regression = subprocess.run([sys.executable, HERE / "verify.py"], check=True,
                                     stdout=subprocess.PIPE)
-        print(regression.stdout.decode("ascii"), flush=True)
+        print(regression.stdout.decode("ascii").strip().replace("\r\n", "\n"), flush=True)
         (out / f"{NAME}-Checks.rpt").write_bytes(regression.stdout)
         flags = ("--severity-all", "--exit-code-violations")
-        kicad("sch", "erc", *flags, "-o", out / f"{NAME}-ERC.rpt", SCH)
         for fmt, suffix in (("report", "rpt"), ("json", "json")):
+            kicad("sch", "erc", *flags, "--format", fmt, "-o", out / f"{NAME}-ERC.{suffix}", SCH)
             kicad("pcb", "drc", *flags, "--all-track-errors", "--schematic-parity",
                   "--refill-zones", "--format", fmt, "-o", out / f"{NAME}-DRC.{suffix}", BOARD)
+        for kind in ("ERC", "DRC"):
+            report = json.loads((out / f"{NAME}-{kind}.json").read_text(encoding="utf-8"))
+            check(not report["ignored_checks"], f"Review disabled {kind} checks")
+            if kind == "ERC":
+                check(len(report["sheets"]) == 8, "Expected eight schematic sheets")
+            else:
+                check(not report["schematic_parity"] and not report["unconnected_items"],
+                      "Schematic mismatch or unconnected items")
         assembly(out, work / "native.csv")
         fabrication(out, work / "fab")
         kicad("pcb", "export", "ipcd356", "-o", out / f"{NAME}.d356", BOARD)

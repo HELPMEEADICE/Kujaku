@@ -2861,7 +2861,7 @@
 	) (symbol "PeacockMainV3:BatteryLink" (pin_names (offset 0.8)) (exclude_from_sim no) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 7.62 0) (effects (font (size 1 1)) )) (property "Value" "BatteryLink" (at 0 -7.62 0) (effects (font (size 1 1)) )) (property "Footprint" "" (at 0 0 0) (effects (font (size 1 1)) ))
     (symbol "BatteryLink_0_1" (rectangle (start -12.7 5.08) (end 12.7 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
-    (symbol "BatteryLink_1_1" (pin passive line (at -15.24 2.54 0) (length 2.54) (name "CHG_5V" (effects (font (size 0.9 0.9)) )) (number "1" (effects (font (size 0.85 0.85)) ))) (pin passive line (at -15.24 0 0) (length 2.54) (name "SDA" (effects (font (size 0.9 0.9)) )) (number "2" (effects (font (size 0.85 0.85)) ))) (pin passive line (at -15.24 -2.54 0) (length 2.54) (name "SCL" (effects (font (size 0.9 0.9)) )) (number "3" (effects (font (size 0.85 0.85)) ))) (pin passive line (at 15.24 2.54 180) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)) )) (number "4" (effects (font (size 0.85 0.85)) ))) (pin passive line (at 15.24 0 180) (length 2.54) (name "SHIELD" (effects (font (size 0.9 0.9)) )) (number "MP" (effects (font (size 0.85 0.85)) ))))) (symbol "Connector_Generic:Conn_01x02"
+    (symbol "BatteryLink_1_1" (pin passive line (at -15.24 2.54 0) (length 2.54) (name "CHG_5V" (effects (font (size 0.9 0.9)) )) (number "1" (effects (font (size 0.85 0.85)) ))) (pin passive line (at -15.24 0 0) (length 2.54) (name "SDA" (effects (font (size 0.9 0.9)) )) (number "2" (effects (font (size 0.85 0.85)) ))) (pin passive line (at -15.24 -2.54 0) (length 2.54) (name "SCL" (effects (font (size 0.9 0.9)) )) (number "3" (effects (font (size 0.85 0.85)) ))) (pin passive line (at 15.24 2.54 180) (length 2.54) (name "GND" (effects (font (size 0.9 0.9)) )) (number "4" (effects (font (size 0.85 0.85)) ))) (pin passive line (at 15.24 0 180) (length 2.54) (name "SHIELD" (effects (font (size 0.9 0.9)) )) (number "MP" (effects (font (size 0.85 0.85)) ))))) (symbol "PeacockMainV3:Remote_Switch"
 		(pin_names
 			(offset 1.016)
 			(hide yes)
@@ -2881,7 +2881,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "Remote_Switch"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2891,7 +2891,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PeacockMainV3:Remote_Switch"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2913,7 +2913,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Remote button wire pads"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2935,7 +2935,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
+		(property "ki_fp_filters" "PeacockMainV3:Remote_Switch"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2946,7 +2946,7 @@
 				)
 			)
 		)
-		(symbol "Conn_01x02_1_1"
+		(symbol "Remote_Switch_1_1"
 			(rectangle
 				(start -1.27 1.27)
 				(end 1.27 -3.81)
@@ -3927,7 +3927,7 @@
 (wire (pts (xy 374.65 137.16) (xy 378.46 137.16)) (stroke (width 0) (type default)) (uuid "2c66f910-de23-5042-b2ad-bf9856937361"))
 (global_label "GND" (shape passive) (at 378.46 137.16 180) (effects (font (size 0.9 0.9)) (justify left)) (uuid "2324e4af-0640-5171-8324-45b7e90ff3ff") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 378.46 137.16 0) (effects (font (size 0.9 0.9)) (hide yes))))
 (wire (pts (xy 374.65 139.7) (xy 378.46 139.7)) (stroke (width 0) (type default)) (uuid "d51811ac-4135-54fa-b1ae-ecb0a1c3a33d"))
-(global_label "GND" (shape passive) (at 378.46 139.7 180) (effects (font (size 0.9 0.9)) (justify left)) (uuid "04dd2007-a942-5f07-89fb-8967a0360c8d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 378.46 139.7 0) (effects (font (size 0.9 0.9)) (hide yes)))) (symbol (lib_id "Connector_Generic:Conn_01x02") (at 246.38 118.11 0) (unit 1)
+(global_label "GND" (shape passive) (at 378.46 139.7 180) (effects (font (size 0.9 0.9)) (justify left)) (uuid "04dd2007-a942-5f07-89fb-8967a0360c8d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 378.46 139.7 0) (effects (font (size 0.9 0.9)) (hide yes)))) (symbol (lib_id "PeacockMainV3:Remote_Switch") (at 246.38 118.11 0) (unit 1)
         (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "d1d9d9b3-b543-5ce4-9c21-7e97c5902a95")
         (property "Reference" "J15" (at 250.68 116.81 0) (effects (font (size 1 1)) (justify left))) (property "Value" "FLASH" (at 250.68 118.46 0) (effects (font (size 0.9 0.9)) (justify left))) (property "Footprint" "PeacockMainV3:Remote_Switch" (at 246.38 118.11 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "" (at 246.38 118.11 0) (effects (font (size 1 1)) (hide yes))) (property "MPN" "" (at 246.38 118.11 0) (effects (font (size 1 1)) (hide yes))) (property "Manufacturer" "" (at 246.38 118.11 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "0341b71f-62ae-5888-bdfa-5368aa10296a")) (pin "2" (uuid "c15c2cf4-8372-5f73-9c67-8d37b0453ee7")) (property "LCSC" "" (at 246.38 118.11 0) (effects (font (size 1 1)) (hide yes))) (property "SMT_Populate" "No" (at 246.38 118.11 0) (effects (font (size 1 1)) (hide yes))) (instances (project "PeacockMainV3" (path "/a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2/85958681-2c01-5db0-964d-097aba42138c" (reference "J15") (unit 1)))))
         (wire (pts (xy 241.3 118.11) (xy 237.49 118.11)) (stroke (width 0) (type default)) (uuid "6b2253f9-b703-55f8-8b6f-42ee99861eac"))
