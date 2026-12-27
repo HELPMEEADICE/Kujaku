@@ -1,5 +1,5 @@
 (kicad_sch (version 20250114) (generator "eeschema") (uuid "a6e702a8-2714-5d5b-929a-2f7b3dbe9ae2") (paper "A4")
-(title_block (title "Peacock Smart Mainboard") (rev "V3") (company "Peacock") (comment 1 "12-channel PWM and current measurement / 3S input / BLE"))
+(title_block (title "Peacock Smart Mainboard") (date "2026-12-27") (rev "V3") (company "Peacock") (comment 1 "12-channel PWM and current measurement / 3S input / BLE"))
 (lib_symbols)
 (text "Peacock Smart Mainboard V3" (at 15.24 20 0) (effects (font (size 4 4)) (justify left)) (uuid "dbdd33c9-cac5-58dd-839b-42be5cff4e24"))
 (text "Power, control, twelve PWM channels, and dual PY32 telemetry" (at 15.24 28 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "0bacbf24-d26a-5d10-8696-5529069f7a8f"))

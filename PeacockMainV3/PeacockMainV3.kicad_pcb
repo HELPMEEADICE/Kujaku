@@ -3208,6 +3208,18 @@
 				)
 			)
 		)
+		(property "Assembly Notes" "Hand solder U7. TI DGS-10, 0.50 mm pitch, no paste. Verify pin 1 and ID at 0x44."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f2c2466-4056-442b-8309-658236a4a273")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(layer "F.Fab")
