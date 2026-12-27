@@ -6,7 +6,8 @@ Kujaku 是一套用于孔雀造型灯光装置的开源硬件与固件设计，�
 
 ## 项目内容
 
-- [主板 V2.1](PeacockMainV2_1/PeacockMainV2_1-Design.md)：KiCad 原理图、PCB、制造文件与设计记录，提供 12 路 PWM 和电流采样。
+- [主板 V3](PeacockMainV3/PeacockMainV3-Design.md) 是面向 A2 的双层打样版，保留 12 路 PWM 和电流采样。可直接打开 [KiCad 工程](PeacockMainV3/PeacockMainV3.kicad_pro) 或查看 [八页原理图](PeacockMainV3/PeacockMainV3-Schematic.pdf)。
+- [主板 V2.1](PeacockMainV2_1/PeacockMainV2_1-Design.md) 保留为 V3 的对照版本。
 - [电池板 A2](PeacockBattery/A2/PeacockBattery-Design.md)：3S 电池、充电与握把接口设计，包含制造资料。
 - [ESP32-C3 固件](firmware/peacock-esp32c3/README.md)：Rust 固件，包含灯效、音频、BLE 和电源管理；编译、烧录及接口说明见其 README。
 - [外壳](PeacockEnclosure/)与[装配效果图](renders/)：DWG、STL、模型导出和渲染图。
@@ -15,6 +16,8 @@ Kujaku 是一套用于孔雀造型灯光装置的开源硬件与固件设计，�
 ## 开始使用
 
 使用 KiCad 10 打开相应目录中的 `.kicad_pro`，并参考各设计记录中的接口、物料和制造说明。外壳模型位于 `PeacockEnclosure/`。固件的工具链、构建和烧录步骤详见[固件说明](firmware/peacock-esp32c3/README.md)。
+
+**主板 V3 装配变更**　电源由 A2 控制，V3 已取消 J14 跳线。U7 改用手装 INA226AIDGSR。请配套使用 [V3 制造与装配资料](PeacockMainV3/PeacockMainV3-Design.md#制造与装配)，尤其注意 J16 的底部触点和双面母线加固。
 
 **项目仍需实物验证。** ERC/DRC 结果不代表整机通过验证；电池接触、充放电保护、温升、装壳及接口兼容性等须按对应版本的设计记录完成验证。固件中的 PY32 采样从机协议仍是提案，仓库未提供该从机固件。制作或上电前请先阅读相关设计记录。
 

@@ -1,0 +1,19 @@
+(version 1)
+(rule "Protect the ESP32 and microphone bottom ground reference"
+  (condition "A.NetName != 'GND' && (A.intersectsArea('ESP32-C3 bottom ground plane') || A.intersectsArea('Microphone bottom ground plane'))")
+  (constraint disallow track via))
+(rule "J1-J12 fused positive - 1.00 mm minimum"
+  (condition "A.NetName == '/Channels */CH*_POS'")
+  (constraint track_width (min 1.00mm)))
+(rule "J1-J12 switched return - 0.75 mm minimum"
+  (condition "A.NetName == '/Channels */CH*_NEG'")
+  (constraint track_width (min 0.75mm)))
+(rule "No output feed or return vias"
+  (condition "A.NetName == '/Channels */CH*_POS' || A.NetName == '/Channels */CH*_NEG'")
+  (constraint disallow via))
+(rule "Keep the switching and feedback loops on top"
+  (condition "A.NetName == '/Power/BUCK_SW' || A.NetName == '/Power/BUCK_BOOT' || A.NetName == '/Power/BUCK_FB'")
+  (constraint disallow via))
+(rule "USB data width"
+  (condition "A.NetName == '/Control/USB_D*'")
+  (constraint track_width (min 0.20mm) (max 0.20mm)))

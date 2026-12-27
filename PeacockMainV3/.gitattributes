@@ -1,0 +1,4 @@
+# Keep the original 80-column IPC records, including their padding.
+*.d356 -text -diff
+# The supplied Espressif STEP model is a CAD asset.
+*.step -diff

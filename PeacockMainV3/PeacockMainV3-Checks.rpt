@@ -1,0 +1,21 @@
+Edge.Cuts graphics: 18
+F.Mask graphics: 11
+B.Mask graphics: 1
+Rule areas including footprint keepouts: 10
+26 locked footprints, 198 references, 593 pads
+Track group             V2.1 mm  vias       V3 mm  vias
+All                     6414.81   760     5737.85   709
+Fused feeds              148.55     4       93.81     0
+Switched returns          40.42     0       40.12     0
+CH5 feed                  40.65     4        8.00     0
+ISENSE                  1050.28    50      828.06    44
+ISENSE_9                 267.54     6       72.25     4
+PWM                     1250.08    98     1175.56    85
+I2C                      585.42    68      517.57    56
+3.3V_SYS                 542.95    52      506.05    43
+BUCK_BOOT                  9.70     2        2.00     0
+BUCK_FB                   13.47     2        5.55     0
+5V_BUCK                   88.93     8       20.09     2
+PeacockMainV2_1: 801 via/pad drills vs 546 exposed SMD lands, 25 overlaps
+PeacockMainV3: 748 via/pad drills vs 546 exposed SMD lands, 0 overlaps
+PASS: two copper layers, 1.60 mm, mechanical interfaces and migrated pad nets
